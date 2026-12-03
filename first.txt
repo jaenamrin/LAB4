@@ -3,4 +3,7 @@ lalaland
 i see the devil 
 no other choice 
 Change in main 
+HEAD
 Change in main for zad3 
+Change in zad3 
+709836a (Change first.txt in zad3)
