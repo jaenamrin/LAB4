@@ -2,4 +2,8 @@
 lalaland 
 i see the devil 
 no other choice 
+HEAD
 Change in main 
+
+Change in zad2 
+a997573 (Change first.txt in zad2)
